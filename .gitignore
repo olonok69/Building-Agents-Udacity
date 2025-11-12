@@ -1,0 +1,18 @@
+*.zip
+.env
+*.pyc
+__pycache__/    
+.venv/
+venv/
+*.pdf
+.DS_Store
+project/starter/chromadb/chroma.sqlite3
+project/starter/chromadb/798c8fcc-fc1f-4f85-bbfd-89a25c039382/data_level0.bin
+project/starter/chromadb/798c8fcc-fc1f-4f85-bbfd-89a25c039382/length.bin
+examples/Connecting Agents with Databases/sales.db
+*.sqlite3
+*.bin
+*.db
+project/starter/chromadb/chroma.sqlite3
+project/starter/chromadb/798c8fcc-fc1f-4f85-bbfd-89a25c039382/data_level0.bin
+project/starter/chromadb/798c8fcc-fc1f-4f85-bbfd-89a25c039382/length.bin
